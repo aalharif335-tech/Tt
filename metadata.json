@@ -1,0 +1,6 @@
+{
+  "name": "Luminous Speech",
+  "description": "منصة أحدث تقنيات العلاج النطقي والتخاطب المعزز بالذكاء الاصطناعي مع فحص وتحليل صوتي ثلاثي الأبعاد وجلسات تفاعلية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
